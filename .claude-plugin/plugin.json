@@ -6,5 +6,7 @@
     "name": "Classic Audioguide e.K."
   },
   "license": "MIT",
+  "icon": "./assets/icon.png",
+  "privacyPolicyUrl": "https://fibuchat.de/datenschutz",
   "homepage": "https://fibuchat.de/"
 }
