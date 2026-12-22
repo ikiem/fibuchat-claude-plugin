@@ -1,0 +1,10 @@
+{
+  "name": "fibuchat-sevdesk",
+  "version": "0.1.0",
+  "description": "Analyze sevdesk bookkeeping through Fibuchat and carry out supported changes with the account's permission.",
+  "author": {
+    "name": "Classic Audioguide e.K."
+  },
+  "license": "MIT",
+  "homepage": "https://fibuchat.de/"
+}
