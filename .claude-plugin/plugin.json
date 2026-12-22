@@ -7,6 +7,11 @@
   },
   "license": "MIT",
   "icon": "./.claude-plugin/icon.png",
+  "repository": "https://github.com/ikiem/fibuchat-claude-plugin",
+  "documentationUrl": "https://github.com/ikiem/fibuchat-claude-plugin#connect",
+  "supportUrl": "https://fibuchat.de/impressum",
   "privacyPolicyUrl": "https://fibuchat.de/datenschutz",
+  "termsOfServiceUrl": "https://fibuchat.de/nutzungsbedingungen",
+  "keywords": ["sevdesk", "accounting", "bookkeeping", "invoices", "receivables", "buchhaltung", "rechnungen", "belege", "forderungen", "zahlungen"],
   "homepage": "https://fibuchat.de/"
 }
